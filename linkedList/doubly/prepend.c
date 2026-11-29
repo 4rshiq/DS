@@ -10,7 +10,7 @@ typedef struct node
 }node;
 
 node* create_node(int);
-node* append_node(node*, int);
+node* prepend_node(node*, int);
 void print_nodes(node*);
 
 
@@ -31,7 +31,7 @@ int main()
         printf("enter the data: ");
         scanf("%d", &n);
 
-        head = append_node(head, n);
+        head = prepend_node(head, n);
     }
     printf("Your LinkedList is:\n");
     print_nodes(head);
@@ -51,7 +51,7 @@ node* create_node(int x)
     return new;
 }
 
-node* append_node(node* head, int x)
+node* prepend_node(node* head, int x)
 {
     node* new = create_node(x);
     new->next = head;
