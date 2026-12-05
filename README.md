@@ -12,6 +12,9 @@ Using C language for data structures.
 | ├── [Singly](https://github.com/4rshiq/DS/tree/main/linkedList/singly) | Singly linked list implementation |
 | ├── [Doubly](https://github.com/4rshiq/DS/tree/main/linkedList/doubly) | Doubly linked list implementation |
 | └── [Circular](https://github.com/4rshiq/DS/tree/main/linkedList/circular) | Circular linked list implementation |
+|[Stack](https://github.com/4rshiq/DS/tree/main/stack)|primary & secondary stack operation|
+|├── [Array](https://github.com/4rshiq/DS/tree/main/stack/arr)|array based implementation|
+|└── [LinkedList](https://github.com/4rshiq/DS/tree/main/stack/LL)|linkedList based implementation|
 
 > New weekly lab work will be added as the course progresses.
 
