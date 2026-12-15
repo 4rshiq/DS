@@ -13,6 +13,7 @@ Using C language for data structures.
 | ├── [Doubly](https://github.com/4rshiq/DS/tree/main/linkedList/doubly) | Doubly linked list implementation |
 | └── [Circular](https://github.com/4rshiq/DS/tree/main/linkedList/circular) | Circular linked list implementation |
 |[Stack](https://github.com/4rshiq/DS/tree/main/stack)|primary & secondary stack operations|
+|[Queue](https://github.com/4rshiq/DS/tree/main/queue)|primary & secondary queue operations|
 
 > New weekly lab work will be added as the course progresses.
 
