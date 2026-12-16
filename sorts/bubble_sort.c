@@ -4,28 +4,28 @@ void swap(int *a, int *b){
     *a = *b;
     *b = temp;
 }
-void sort(int array[],int n)
+void bubbleSort(int array[],int n)
 {
-     for (int i = 0; i < n; i++)
-    {   int sorted =1;
-        for (int j = 0; j < n-1; j++)
+    for (int i = 0; i < n; i++)
+    {   
+        int sorted =1;
+        for(int j = 0; j < n-1; j++)
         {
            if (array[j]>array[j+1])
             {
                 swap(array+j,array+j+1);
                 sorted =0;
-            }
-            
-       }
-       if (sorted)
-       {
+            } 
+        }
+        if (sorted)
+        {
         break;
-       }
+        }
        
     }
     for (int i = 0; i < n; i++)
     {
-         printf("|%d|",array[i]);
+        printf("|%d|",array[i]);
     }
 }
 int main()
@@ -46,6 +46,6 @@ int main()
         printf("|%d|",array[i]);
     }
     printf("\nyour sorted array is\n");
-    sort(array,n);
+    bubbleSort(array,n);
     return 0;
 }
