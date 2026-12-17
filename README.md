@@ -15,6 +15,8 @@ Using C language for data structures.
 |[Stack](https://github.com/4rshiq/DS/tree/main/stack)|primary & secondary stack operations|
 |[Queue](https://github.com/4rshiq/DS/tree/main/queue)|primary & secondary queue operations|
 |[Searching](https://github.com/4rshiq/DS/tree/main/searching)|searching algorithims|
+|[trees](https://github.com/4rshiq/DS/tree/main/trees)|Tree operations|
+| ├── [binaryTrees](https://github.com/4rshiq/DS/tree/main/Trees/binaryTrees)|BinaryTree operations|
 |[sorts](https://github.com/4rshiq/DS/tree/main/sorts)|sorting algorithims|
 
 > New weekly lab work will be added as the course progresses.
