@@ -17,6 +17,8 @@ Using C language for data structures.
 |[Searching](https://github.com/4rshiq/DS/tree/main/searching)|searching algorithims|
 |[trees](https://github.com/4rshiq/DS/tree/main/trees)|Tree operations|
 | ├── [binaryTrees](https://github.com/4rshiq/DS/tree/main/trees/binaryTrees)|BinaryTree operations|
+| ├── [binarySearchTrees](https://github.com/4rshiq/DS/tree/main/trees/bst)|BinarySearchTree operations|
+| └── [AVL Trees](https://github.com/4rshiq/DS/tree/main/trees/avl)|AVL Tree operations|
 |[sorts](https://github.com/4rshiq/DS/tree/main/sorts)|sorting algorithims|
 
 > New weekly lab work will be added as the course progresses.
